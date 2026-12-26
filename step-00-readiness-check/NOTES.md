@@ -15,7 +15,7 @@ From the check on 2026-12-26 at 21:45 (Karachi time):
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | | Already familiar; nothing read |
+| 1. Git and GitHub | Yes | Already familiar; nothing read |
 | 2. The terminal | Yes | Already familiar; nothing read |
 | 3. Reading TypeScript | Yes | Already familiar; nothing read |
 | 4. HTTP, JSON and APIs | Yes | Already familiar; nothing read |
